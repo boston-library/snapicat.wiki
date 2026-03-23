@@ -10,7 +10,7 @@ An easy and free way to test individual calls is using the API platform Postman.
 
   <img width="793" height="397" alt="PostmanBlankCollection" src="https://github.com/user-attachments/assets/5430626e-7b94-4800-92af-b98d4520f84d" />
 
-4. We have some variables to set up to make our lives easier. These are values that we will want used across the different requests. Some variables you might only want available in individual requests, however. To start, let's set up a variable called `base_url` with the value `https://metadata.api.oclc.org`
+4. We have some variables to set up to make our lives easier. These are values that we will want used across the different requests. Some variables you might only want available in individual requests, however. To start, let's set up a variable called `base_url` with the value `https://metadata.api.oclc.org`. Just click the Variables tab when you're on your Collection's overview page, and enter your variable and value pair.
 5. Set up the first Request, which will be the request that authorizes access to the API and grants us our token. In the left sidebar, click "Add Request"
 6. Change `GET` to `POST`
 7. Type `https://oauth.oclc.org/token?` as the URL
