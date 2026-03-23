@@ -83,7 +83,7 @@ An easy and free way to test individual calls is using the API platform Postman.
 ## Testing Queries
 
 1. In your POST request, click Send
-2. In your GET request, change your `q` parameter key to the query you want to test. Uncheck/change other parameters as needed, such as inCatalogLanguage or itemSubType. Make sure you at minimum have orderBy unchecked. The default is bestMatch, so you can either leave it at that or change it to another value if you want to test a different sort.
+2. In your GET request, change your `q` parameter value to the query you want to test. Uncheck/change other parameters as needed, such as inCatalogLanguage or itemSubType. Make sure you at minimum have orderBy unchecked. The default is bestMatch, so you can either leave it at that or change it to another value if you want to test a different sort.
 3. Click Send. You should now see the response in JSON format, which will tell you information like how many records matched, as well as show you the brief bib information for those records.
 
 When doing the same search in Snapicat, the "match" that is returned for your query is the first record in the results!
