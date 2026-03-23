@@ -1,5 +1,5 @@
 ## Preparing data to search
-Snapicat works best with clean, concise, accurate data. The longer a given value is, the more likely it is to prevent a match. During the data entry process, search data should be careful formulated. If you are working with preexisting data, it should be thoroughly cleaned prior to ingest.
+Snapicat works best with clean, concise, accurate data. The longer a given value is, the more likely it is to prevent a match. During the data entry process, search data should be carefully formulated. If you are working with preexisting data, it should be thoroughly cleaned prior to ingest.
 
 When preparing your data, each data point should be as succinct as possible:
 
@@ -13,4 +13,4 @@ When preparing your data, each data point should be as succinct as possible:
 
 * Year of publication for multi-volume sets or periodicals should comprise only the initial year of publication and not the range of dates. If a year is partially unknown, use a wildcard symbol (*). So for an item printed in the 1870s, enter 187*
 
-When your data is ready for ingest, download this basic search spreadsheet and populate it with your data
+Use [OCLC WorldShare/WorldCat Discovery bibliographic indexes](https://help.oclc.org/Librarian_Toolbox/Searching_WorldCat_Indexes/Bibliographic_records/Bibliographic_record_indexes/Bibliographic_record_index_lists/Alphabetical_list_of_available_WorldShare_and_WorldCat_Discovery_bibliographic_record_indexes) (without colons or equal signs) for your column titles. Carrier data — that is, any data that is not being matched, but that will be included in any bibliographic data — should be prefixed with an exclamation point. For example, your spreadsheet data columns might be: **ti, au, pl, yr, !barcode**
