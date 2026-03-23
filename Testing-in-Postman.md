@@ -89,3 +89,22 @@ An easy and free way to test individual calls is using the API platform Postman.
 When doing the same search in Snapicat, the "match" that is returned for your query is the first record in the results!
 
 Testing queries in Postman is great in particular for exploring how itemType and itemSubType work, as well as how the bibliographic indexes do or do not function the same as they are expected to in WorldShare/WorldCat Discovery.
+
+## Other Requests
+
+The reason I have base_url set up is so I can easily set up other requests, such as my GET retrieve bib request:
+
+1. In your GET brief bibs request, go to the Scripts tab and paste the following in Post-response:
+
+  ```javascript
+  let jsonData = pm.response.json();
+  let oclcNumber = JSON.stringify(jsonData.briefRecords[0].oclcNumber).replace(/[""]/g, "");
+  pm.collectionVariables.set("oclcNumber", oclcNumber);
+  ```
+
+2. Create a new GET request with the URL `{{base_url}}/worldcat/manage/bibs/{{oclcNumber}}`
+3. In the Authorization tab, change Auth Type to Bearer Token and use your `{{access_token}}` variable
+4. In the Headers tab, type `Accept` as your key and `application/marc` as the value for MARC records or `application/marcxml+xml` for MARCXML
+5. Save and rename something like 'retrieve bibs'.
+
+After you authorize in your POST request and test a query with your GET brief bibs request, you can retrieve the full record of the first result, which is the same data you would download from Snapicat. To save to a physical file, after clicking Send to run the query, click the three dots menu next to "Save Response" (which is in the top right corner of the response section) and click "Save Response to File".
