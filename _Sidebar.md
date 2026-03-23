@@ -1,7 +1,6 @@
 ## Start Here!
-[[Basic Workflow]]
-
-[[Resources]]
+* [[Basic Workflow]]
+* [[Resources]]
 
 ## In-Depth Workflow
 1. [[Data Preparation]]
