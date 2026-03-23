@@ -1,6 +1,6 @@
 ## Uploading data
 
-Make sure your data is saved in .xlxs format. If your file has more than one spreadsheet tab, make sure the data you want to search is in the first tab.
+Make sure your data is saved in .xlsx format. If your file has more than one spreadsheet tab, make sure the data you want to search is in the first tab.
 
 Upload your data to Snapicat by either dragging/dropping or clicking "Choose File" from the initial "Upload Catalog Data" screen.
 
