@@ -10,18 +10,36 @@ Select all rows of data to search by checking the box at the top left of the upl
 
 ## Constructing queries
 
-In "Search Records", you will type your query using the OCLC WorldShare/WorldCat Discovery bibliographic indexes in much the same way you would construct a Connexion command line search. **IMPORTANT: when using the OCLC documentation, clicking on an index will show you the information for all forms of the index. Make sure you look at the instructions specific to WorldShare/WorldCat Discovery.**
+A standard call to the metadata API looks like this:
 
-Your constructed query should follow this syntax:
+`https://metadata.api.oclc.org/worldcat/search/brief-bibs?q=bn:9780062240194 AND (cs=dlc OR lv:b)&itemSubType=book-printbook&inCatalogLanguage=eng`
 
-1. Column values linked with AND. These are the column titles in your spreadsheet, followed by a colon and paired curly brackets. For example, ti:{} AND yr:{} AND pb:{}
-2. Additional static qualifiers linked with AND. These will be other bibliographic indexes which you want applied to all searches but which are not in your sheet. For example, AND (cs=dlc OR lv:b)
-3. Additional static qualifiers linked with NOT. For example, NOT p3:volumes
-4. Query parameters, which begin with an ampersand (&) and use an equal sign. It is crucial that there are no spaces before or after the ampersands! For example, &itemSubType=book-printbook&inCatalogLanguage=eng
+So let’s break down each part of this query.
 
-An example query for searching on-order ISBNs but filtering out low-quality records might look like:
+`https://metadata.api.oclc.org/worldcat/search/brief-bibs?` is the type of query we are asking of the Metadata API, searching brief bibliographic records in this example.
 
-`bn:{} AND (cs=dlc OR lv:b) NOT p3:volumes&itemSubType=book-printbook&inCatalogLanguage=eng`
+`q=bn:9780062240194 AND (cs=dlc OR lv:b)` is our main search query (think q for query!). `q=` is the first query parameter of this API call. This search query is searching for the ISBN using the bn index. Using Boolean logic, it is also asking that records either be from the Library of Congress using the cs index, or that their encoding level be “blank”, or the fullest level. The tool will always supply the first part of the call `https://metadata.api.oclc.org/worldcat/search/brief-bibs?q=`. You will be scripting the rest of the query.
+
+`&itemSubType=book-printbook` is saying that not only do we only want to limit our results to books, but also that those books must be print, not electronic or microform. This query parameter is introduced with an ampersand, as is every query parameter that comes after the q query parameter. You could also approximate this parameter with `NOT mt:mic NOT mt:elc` in the q parameter.
+
+`&inCatalogLanguage=eng` limits our results to records cataloged by English-speaking libraries, regardless of the language of the item itself. You could recreate this parameter with `AND ll:eng`
+
+When using the tool, you would construct this query by typing everything after `q=` in the Search Box. When you want to reference a column in your spreadsheet, you use curly brackets. For the above example, to search a column of ISBNs, you would type `bn:{}` in the Search Box. This tells the tool to look for a column named bn in your data and plug each row of the column into the query one by one.
+
+Some data, like `(cs=dlc OR lv:b)` do not need to be present in your spreadsheet. You can type them directly into the search box and have them run for every line of data. You could, for example, add `AND dx:rda` to the search box to limit results to RDA records.
+
+You also directly type other query parameters, like `&inCatalogLanguage=eng`, into the Search Box.
+
+If searching the above example, your query string would be:
+
+`bn:{} AND (cs=dlc OR lv:b)&itemSubType=book-printbook&inCatalogLanguage=eng`
+
+When constructing your query, follow these best practices:
+* Start with any spreadsheet data, such as `bn:{}`, connected by the Boolean operator AND
+* Next, include any manually entered indexes connected by the Boolean operator AND, such as `AND dx:rda`
+* Next, include any manually entered indexes connected by the Boolean operator OR within parentheses, connected to the rest of the query by AND, such as `AND (cs=dlc OR lv:b)`
+* Next, include any manually entered indexes which you wish to negate connected by the Boolean operator NOT, such as `NOT p3:volumes`
+* Finally, add query parameters connected by an ampersand, such as `&inCatalogLanguage=eng`. NOTE THAT YOU CANNOT NEGATE QUERY PARAMETERS THE WAY YOU CAN NEGATE INDEXES. Also note that you cannot have spaces before or after the ampersand which starts a query parameter!
 
 As you construct your query, the API call preview under the input box will update using the values from the first row of uploaded selected data.
 
