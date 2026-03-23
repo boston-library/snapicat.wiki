@@ -11,6 +11,6 @@ When preparing your data, each data point should be as succinct as possible:
 
 * Publisher names should not include common terms for business entities (company, and co., inc., sons, LLC, etc.) Prefer publishers to be entered via a single word or name (Longmans, Houghton, Cadell, Arion, etc.)
 
-* Year of publication for multi-volume sets or periodicals should comprise only the initial year of publication and not the range of dates. If a year is partially unknown, use a wildcard symbol (*). So for an item printed in the 1870s, enter 187*
+* Year of publication for multi-volume sets or periodicals should comprise only the initial year of publication and not the range of dates. If a year is partially unknown, use a wildcard symbol (\*). So for an item printed in the 1870s, enter 187\*. You can also use a question mark. For any "u" in your year data, for example 19uu, replace the u's with zeros.
 
 Use [OCLC WorldShare/WorldCat Discovery bibliographic indexes](https://help.oclc.org/Librarian_Toolbox/Searching_WorldCat_Indexes/Bibliographic_records/Bibliographic_record_indexes/Bibliographic_record_index_lists/Alphabetical_list_of_available_WorldShare_and_WorldCat_Discovery_bibliographic_record_indexes) (without colons or equal signs) for your column titles. Carrier data — that is, any data that is not being matched, but that will be included in any bibliographic data — should be prefixed with an exclamation point. For example, your spreadsheet data columns might be: **ti, au, pl, yr, !barcode**
