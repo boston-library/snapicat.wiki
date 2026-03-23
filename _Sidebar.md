@@ -1,7 +1,10 @@
 ## Start Here!
-1. [[Basic Workflow]]
+[[Basic Workflow]]
+
+## In-Depth Workflow
+1. [[Data Preparation]]
+2. [[Searching]]
+3. [[Exporting Data]]
 
 ## More Information
-2. [[Data Preparation]]
-3. [[Searching]]
-4. [[Exporting Data]]
+* [[Presentations]]
