@@ -1,6 +1,6 @@
 When constructing your Snapicat queries, it can be useful to test that API call on individual items. Because Snapicat only returns the first record according to which "order by" you choose as the "match", it can also be useful to see all the records returned for any API call.
 
-An easy and free way to test individual calls is using the API platform Postman. You can use Postman in-browser or as a desktop application, depending on your needs and the preferences of your IT department. I use in-browser so will walking through that setup.
+An easy and free way to test individual calls is using the API platform Postman. You can use Postman in-browser or as a desktop application, depending on your needs and the preferences of your IT department. I use in-browser so will be walking through that setup.
 
 ## Setup
 
