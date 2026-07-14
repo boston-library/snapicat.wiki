@@ -1,0 +1,4 @@
+## Newline characters in MARC export
+When exporting MARC21, Snapicat separates records using the ```\n``` character. MarcEdit has no trouble opening a file where records are separated like this. However, our ILS Polaris cannot read past this character.
+
+If you encounter issues importing records into your system directly from Snapicat, try opening the file with MarcEdit and recompiling to MARC.
