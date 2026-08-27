@@ -1,4 +1,6 @@
-<img style="display:block;float:none;margin-left:auto;margin-right:auto" alt="snapicat_final" src="https://github.com/user-attachments/assets/fa279b4e-2b12-4ad7-93be-d38ce757af8b" />
+<p align="center" width="100%">
+<img width="300" height="300" alt="snapicat_final" src="https://github.com/user-attachments/assets/fa279b4e-2b12-4ad7-93be-d38ce757af8b" />
+</p>
 
 Boston Public Library has developed a novel, open-source cataloging software tool Snapicat which is transforming how the library approaches its historic cataloging backlogs and supports the timely description of its incoming volume of new materials for the public. Snapicat allows skilled catalogers to query large spreadsheets of minimal book data against OCLC WorldCat, the world’s largest database of bibliographic information relied upon daily by libraries as their source of data for library catalogs, and return rich library records that allow expanded intellectual access to these materials. Combined with human talent and traditional cataloging workflows, Snapicat has exponentially expanded BPL’s capacity to describe its historic holdings in its online catalogs.
 
