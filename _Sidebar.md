@@ -1,4 +1,4 @@
-# [[About]]
+# [[About Snapicat]]
 
 ## Start Here!
 * [[Basic Workflow]]
